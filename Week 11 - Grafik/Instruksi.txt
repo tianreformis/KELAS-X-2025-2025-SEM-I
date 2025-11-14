@@ -1,0 +1,16 @@
+Persentase Etnis Di Banjarmasin, Pie
+Berat Badan Kelas XB, Kolom
+Data Pemasukan Kas Kelas di tiap bulan, Kolum, Area
+
+Simpan File kedalam folder 
+Week 12 - Grafik (Nama Folder) 
+Nama File, NamaKalian_Grafik (File)
+
+Latihan : 
+Jumlah Penduduk menurut kelompok umur di kalimantan selatan
+
+Keterangan 
+1. Samakan datanya.
+2. Buatlah Grafik berdasarkan datanya.
+3. 
+

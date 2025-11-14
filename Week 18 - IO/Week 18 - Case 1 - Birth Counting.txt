@@ -1,0 +1,16 @@
+//filename Week 18 - Case 1 - Birth Counting
+#include <iostream> //header
+using namespace std;//standard namespace
+
+int main() { //main function
+	int birthYear; //membuat variabel
+	cout<<"Masukkan Tahun Lahir Anda :";
+	cin>>birthYear;//memasukkan nilai kedalam variabel dengan input 
+	
+	int age = 2025 - birthYear;
+	
+	cout<<"Umur anda adalah : "<<age<<endl; //menampilkan hasil inputan dengan output
+
+	
+	return 0;
+}

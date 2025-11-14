@@ -1,0 +1,13 @@
+//week 18 - IO - Case 1 Input Name
+#include <iostream> 
+using namespace std;
+
+int main(){
+    string name;//buat
+    
+    cout<<"Masukkan Nama Anda : ";cin>>name; //input
+    
+    cout<<"Nama Anda Adalah : "<<name; //output
+    
+    return 0;
+}

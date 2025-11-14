@@ -1,0 +1,2 @@
+//Case 2 :
+Buatlah perhitungan 12 + 12 * 50 didalam c++

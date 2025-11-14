@@ -1,0 +1,29 @@
+https://www.onlinegdb.com/online_c++_compiler
+
+
+Case 1 :
+buatlah dua buah variabel yang menyimpan bilangan bulat kemudian 
+isilah nilai variabel pertama dengan 10, 
+isilah nilai variabel kedua dengan 20,
+dan buatlah variabel hasil untuk mengalikan variabel pertama dikali variabel kedua.
+
+
+
+Folder Name : Week 17 - Variable and Data Type
+
+Cara Simpan File Kodingan
+1. Buat Folder
+2. Buka Aplikasi bernama Notepad
+3. Salin kode dari onlinegbd ke notepad.
+4. Simpan Notepad nya ke dalam Folder yang sudah dibuat.
+5. Simpan Notepad dengan Nama "Week 17 - Case 1 - Multiply"
+
+Case 2 :
+Buatlah hasil perhitugnan dari 
+15 * 15 - 15 + 15 dengan c++ 
+Filename "Week 17 - Case 2 - Simple Calculator"
+
+Case 3 : 
+Buatlah Biodata 
+Berisi Nama Panggilan, Alamat, Kelas, Umur, 
+Filename "Week 17 - Case 3 - Biodata"
